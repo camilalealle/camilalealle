@@ -46,10 +46,10 @@ AI-assisted web dashboard development: HTML, CSS, JavaScript and GitHub Pages.
 
 | Project | Analytical evidence | Dashboard |
 |:---|:---|:---:|
-| [**RappiPlus**](https://github.com/camilalealle/rappiplus-business-analysis) | Revenue, profitability and retention: **29.88% profit margin**; A/B test with no statistically significant improvement (p = 0.4161). | [PDF](https://github.com/camilalealle/rappiplus-business-analysis/blob/main/dashboard/RappiPlus%20Dashboard.pdf) |
-| [**Andes Capital**](https://github.com/camilalealle/andes-capital-business-intelligence) | Power BI, star schema and DAX: **8,500 transactions** and **11.14% YoY sales growth**. | [PDF](https://github.com/camilalealle/andes-capital-business-intelligence/blob/main/powerbi/Andes_Capital_Business_Intelligence.pdf) |
-| [**Andes Retail**](https://github.com/camilalealle/andes-retail-sales-performance) | Commercial performance across three countries: **6.8% revenue decline**; distinction between relative and absolute losses. | [Live](https://app.powerbi.com/view?r=eyJrIjoiOTNjOGExNTktZGU0Ni00YWUwLTg2ODctYTZjZDc5YjcxNmFkIiwidCI6ImI3NzI2MWNlLTJiZGYtNDk5ZC05ZTQ4LWYyNTAyM2NiZjlmZiIsImMiOjR9) |
-| [**Walmart Sales Intelligence**](https://github.com/camilalealle/walmart-ai-sales-intelligence) | Validated **28,845 records**; Type B stores generated **38% more sales per sq ft** than Type A. AI-assisted Tableau Data App. | [Live](https://camilalealle.github.io/walmart-ai-sales-intelligence/) |
+| [**RappiPlus**](https://github.com/camilalealle/rappiplus-business-analysis) | Revenue, profitability and retention: **29.88% profit margin**; A/B test with no statistically significant improvement (p = 0.4161). | [Power BI · PDF](https://github.com/camilalealle/rappiplus-business-analysis/blob/main/dashboard/RappiPlus%20Dashboard.pdf) |
+| [**Andes Capital**](https://github.com/camilalealle/andes-capital-business-intelligence) | Power BI, star schema and DAX: **8,500 transactions** and **11.14% YoY sales growth**. | [Power BI · PDF](https://github.com/camilalealle/andes-capital-business-intelligence/blob/main/powerbi/Andes_Capital_Business_Intelligence.pdf) |
+| [**Andes Retail**](https://github.com/camilalealle/andes-retail-sales-performance) | Commercial performance across three countries: **6.8% revenue decline**; distinction between relative and absolute losses. | [Power BI · Live](https://app.powerbi.com/view?r=eyJrIjoiOTNjOGExNTktZGU0Ni00YWUwLTg2ODctYTZjZDc5YjcxNmFkIiwidCI6ImI3NzI2MWNlLTJiZGYtNDk5ZC05ZTQ4LWYyNTAyM2NiZjlmZiIsImMiOjR9) |
+| [**Walmart Sales Intelligence**](https://github.com/camilalealle/walmart-ai-sales-intelligence) | Validated **28,845 records**; Type B stores generated **38% more sales per sq ft** than Type A. AI-assisted Tableau Data App. | [Tableau · Live web app](https://camilalealle.github.io/walmart-ai-sales-intelligence/) |
 
 ### Customer Behavior & Conversion Analytics
 
